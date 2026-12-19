@@ -16,5 +16,8 @@ Contiene: unità di misura (centimetri), piani e coordinate, ordine di lavoro, p
 ## Fonte
 Versione riscritta e adattata al connettore ufficiale a partire dalla skill di [rahayesj/ClaudeFusion360MCP](https://github.com/rahayesj/ClaudeFusion360MCP), pubblicata con licenza MIT.
 
+## Sostieni il progetto
+Se questa skill ti è utile, puoi sostenere il lavoro su [GitHub Sponsors](https://github.com/sponsors/marullialessandro-svg) ☕
+
 ## Licenza
 MIT, vedi `LICENSE`.
